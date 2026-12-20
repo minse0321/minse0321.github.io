@@ -180,7 +180,7 @@ main>section{padding:88px 0 0}
 .dhead h1{font-size:clamp(30px,4.4vw,50px);font-weight:900;letter-spacing:-.04em;line-height:1.1;margin:4px 0 12px}
 .dhead .stack{font-weight:600}
 .pshot{position:relative;aspect-ratio:4/3;border:2px solid var(--navy);border-radius:24px;overflow:hidden;background:var(--white);box-shadow:6px 6px 0 var(--navy);transform:rotate(2deg)}
-.pshot img{width:100%;height:100%;object-fit:cover;display:block}
+.pshot img{width:100%;height:100%;object-fit:contain;padding:12px;background:var(--white);display:block}
 .pshot .ph{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:var(--navy-70);font-size:14px;font-weight:600;background:repeating-linear-gradient(45deg,var(--white),var(--white) 12px,var(--ice) 12px,var(--ice) 24px)}
 .pshot .ph b{background:var(--white);border:1.5px solid var(--navy);border-radius:999px;padding:2px 12px;color:var(--navy)}
 .pshot.empty img{display:none}.pshot.empty .ph{display:flex}
@@ -302,7 +302,7 @@ tr:nth-child(even) td{background:var(--ice)}
     <div class="hero-row">
       <div class="meta">
         <div><small>Based in</small><b data-i="based">서울, 대한민국</b></div>
-        <div><small>Current</small><b data-i="current">SCM·데이터 분석 직무 찾는 중</b></div>
+        <div><small>Current</small><b data-i="current">데이터로 흐름을 개선하는 일 찾는 중</b></div>
         <div><small>Focus</small><b data-i="focus">재고, 배송, 물류 데이터</b></div>
       </div>
       <div>
@@ -322,7 +322,7 @@ tr:nth-child(even) td{background:var(--ice)}
         <a class="bubble b5" href="#/wavelength">Wavelength ♪</a>
       </div>
       <div class="photo" id="photo">
-        <img src="photo.jpg?v=20261125" alt="최민서 사진" onerror="this.parentNode.classList.add('empty')">
+        <img src="photo.jpg?v=20261220" alt="최민서 사진" onerror="this.parentNode.classList.add('empty')">
         <div class="ph"><div class="mono">MC</div><p data-i="photoHint">Coming Soon...</p></div>
       </div>
     </div>
@@ -347,8 +347,8 @@ tr:nth-child(even) td{background:var(--ice)}
             <div class="tags"><span class="tag">Python</span><span class="tag">SciPy</span><span class="tag">Tableau</span><span class="tag warn" data-i="olBadge">주문 94,184건 기준</span></div></div>
         </a>
       </div>
-      <p class="label" data-i="moreLabel">More Projects</p>
-      <p class="muted" style="margin:4px 0 0" data-i="moreSub">궁금한 걸 하나씩 파 본 프로젝트들이에요.</p>
+      <p class="label" data-i="moreLabel">연습 분석 (Practice)</p>
+      <p class="muted" style="margin:4px 0 0" data-i="moreSub">도구와 분석 방법을 익히려고 해 본 작업이에요.</p>
       <div class="sub-works">
         <a class="mini" href="#/netflix"><h4 data-i="nfHook">#평점 높은 장르는 따로 있을까요?</h4><small class="pname">Netflix Content Analysis</small><p data-i="nfCard">장르, 언어, 인기도, 연도별 작품 수를 살펴봤어요. 검정 없이 기술 통계만 썼어요.</p><div class="tags"><span class="tag warn" data-i="nfBadge">기술 통계</span></div></a>
         <a class="mini" href="#/ohtani"><h4 data-i="ohHook">#오타니는 왜 이렇게 잘할까요?</h4><small class="pname">Ohtani Career Batting</small><p data-i="ohCard">오타니의 2018~2025 정규 시즌 타격을 SQL 윈도우 함수로 시즌별로 비교했어요.</p><div class="tags"><span class="tag warn" data-i="ohBadge">일부 수치 확인 중</span></div></a>
@@ -401,7 +401,7 @@ var T={
 ko:{
  nWorks:"프로젝트",nSkills:"기술",nCareer:"이력서 밖",nContact:"연락하기 →",
  logo:"강동구흰수염고래",hello:"안녕하세요 👋",name:"최민서<span class='dot'>.</span>",
- based:"서울, 대한민국",current:"SCM·데이터 분석 직무 찾는 중",focus:"재고, 배송, 물류 데이터",
+ based:"서울, 대한민국",current:"데이터로 흐름을 개선하는 일 찾는 중",focus:"재고, 배송, 물류 데이터",
  statement:"물건의 이동에서 <mark>비즈니스의 흐름</mark>을 찾습니다.",tagline:"Interested in Supply Chain, Operations &amp; Business.",
  intro:"물류와 유통을 공부하고, 경영학을 통해 비즈니스 전반을 이해해 가고 있습니다. 다양한 경험과 프로젝트를 통해 세상이 움직이는 방식을 탐구합니다.",
  photoHint:"Coming Soon...",
@@ -410,7 +410,7 @@ ko:{
  worksTitle:"Selected Works",worksSub:"제일 자신 있는 두 개예요. 질문을 직접 세우고 끝까지 확인하려고 했던 프로젝트예요.",
  dsStat:"죽은 재고에 묶인 자본 (989개 중 192개)",dsCard:"안 팔리고 쌓여 있는 식료품 재고를 찾고, 거기 묶인 돈이 얼마인지 계산했어요. 죽은 재고 기준은 제가 직접 정했어요.",dsBadge:"교육용 데이터",
  olStat:"제때 도착 vs 늦은 배송, 평균 리뷰 점수",olCard:"배송이 늦으면 리뷰 점수도 떨어질까? 차트로 끝내지 않고 통계 검정까지 해 봤어요.",olBadge:"주문 94,184건 기준",
- moreLabel:"More Projects",moreSub:"궁금한 걸 하나씩 파 본 프로젝트들이에요.",
+ moreLabel:"연습 분석 (Practice)",moreSub:"도구와 분석 방법을 익히려고 해 본 작업이에요.",
  nfCard:"장르, 언어, 인기도, 연도별 작품 수를 살펴봤어요. 검정 없이 기술 통계만 썼어요.",nfBadge:"기술 통계",
  ohCard:"오타니의 2018~2025 정규 시즌 타격을 SQL 윈도우 함수로 시즌별로 비교했어요.",ohBadge:"일부 수치 확인 중",
  wvCard:"가상의 음악 앱 사용자 로그를 직접 만들어서 리텐션이랑 퍼널 분석을 연습했어요.",wvBadge:"시뮬레이션 데이터",
@@ -427,7 +427,7 @@ ko:{
 en:{
  nWorks:"Works",nSkills:"Skills",nCareer:"Beyond the Resume",nContact:"Contact →",
  logo:"Gangdong Blue Whale",hello:"Hi there 👋",name:"Minseo Choi<span class='dot'>.</span>",
- based:"Seoul, South Korea",current:"Looking for SCM and data analyst roles",focus:"Inventory, delivery, logistics data",
+ based:"Seoul, South Korea",current:"Looking for work that improves how things flow, using data",focus:"Inventory, delivery, logistics data",
  statement:"Understanding business through <mark>the movement of goods.</mark>",tagline:"Interested in Supply Chain, Operations &amp; Business.",
  intro:"I studied logistics and distribution, and I am now building a broader understanding of business through business administration. Through different experiences and projects, I explore how the world moves.",
  photoHint:"Coming Soon...",
@@ -436,7 +436,7 @@ en:{
  worksTitle:"Selected Works",worksSub:"My two strongest projects. I set the question myself and tried to check it all the way through.",
  dsStat:"Capital tied up in dead stock (192 of 989 items)",dsCard:"I found grocery stock that sits unsold and calculated how much money is tied up in it. I defined the dead stock rule myself.",dsBadge:"Educational dataset",
  olStat:"Avg review score, on time vs late delivery",olCard:"Do late deliveries drag review scores down? I didn't stop at charts and ran statistical tests.",olBadge:"94,184 orders",
- moreLabel:"More Projects",moreSub:"Smaller projects where I dug into things I was curious about.",
+ moreLabel:"Practice",moreSub:"Smaller pieces of work I did to learn tools and analysis methods.",
  nfCard:"Looked at genres, languages, popularity and titles per year. Descriptive statistics only, no tests.",nfBadge:"Descriptive only",
  ohCard:"Compared Ohtani's 2018 to 2025 regular season batting by season using SQL window functions.",ohBadge:"Some figures being checked",
  wvCard:"Generated user logs for a fictional music app and practiced retention and funnel analysis.",wvBadge:"Simulated data",
@@ -452,19 +452,19 @@ en:{
 }};
 
 var P={
-"dead-stock":{hk:"dsHook",img:"images/dead-stock.jpg",c:"y",title:"Grocery Inventory Dead Stock Analysis",stack:"Python · pandas · Matplotlib · Tableau",
+"dead-stock":{hk:"dsHook",img:"images/dead-stock.png",c:"y",title:"Grocery Inventory Dead Stock Analysis",stack:"Python · pandas · Matplotlib · Tableau",
  link:"https://public.tableau.com/app/profile/minseo.choi4768/viz/GroceryInventoryDeadStockAnalysis/GroceryInventoryDeadStockAnalysis",
  ko:{note:"Kaggle 교육용 데이터셋이고 일부 필드는 생성된 값이에요. 실제 회사 데이터가 아니에요.",
-  q:"<p>어떤 식료품 카테고리에 재고가 안 팔리고 쌓여 있을까? 그 재고에 묶인 돈은 얼마일까? 물류에서 돈이랑 제일 직접 이어지는 게 재고라서 이걸 골랐어요. 튜토리얼을 따라 하지 않고 문제부터 제가 정의해 보고 싶었어요.</p>",
+  q:"<p>어떤 식료품 카테고리에 재고가 안 팔리고 쌓여 있을까? 그 재고에 묶인 돈은 얼마일까? 물류에서 돈이랑 제일 직접 이어지는 게 재고라서 이걸 골랐어요.<br>튜토리얼을 따라 하지 않고 문제부터 제가 정의해 보고 싶었어요.</p>",
   a:"<p>죽은 재고 기준은 제가 정했어요. 업계 표준은 아니에요.</p><ul><li>Dead_Stock_Score = Stock_Quantity × (1 / (Inventory_Turnover_Rate + 1))</li><li>점수 상위 25%이면서 회전율 하위 25%인 상품을 죽은 재고로 봤어요</li><li>묶인 자본 = Stock_Quantity × Unit_Price</li></ul><p>정제할 때는 컬럼명 오타를 고치고 문자열로 된 단가를 숫자로 바꿨어요. 날짜 열 세 개를 변환하고 카테고리가 빈 1행을 지웠어요. 그래서 최종 데이터는 989행, 16열이에요. Python(Google Colab)으로 정제와 EDA를 하고, Tableau Public에 차트 4개짜리 대시보드를 만들었어요.</p>",
   r:"<div class='tw'><table><tr><th>항목</th><th>결과</th></tr><tr><td>죽은 재고로 표시된 상품</td><td>989개 중 192개 (내 기준)</td></tr><tr><td>묶인 자본</td><td>$74,918</td></tr><tr><td>청과</td><td>죽은 재고 66개, 묶인 자본 $26,059 (전체의 35%), 금액 기준 1위</td></tr><tr><td>유지류</td><td>죽은 재고 비율 27.3%, 비율 기준 1위</td></tr><tr><td>음료</td><td>묶인 자본 $12,237, 상품 수는 적지만 단가가 높아요</td></tr></table></div><span class='sug'>제안 (검증 전)</span><div class='tw'><table><tr><th>우선순위</th><th>카테고리</th><th>제안</th><th>확인 방법</th></tr><tr><td>높음</td><td>유지류</td><td>재주문량 줄이기, 공급사 계약 검토</td><td>도입 전후 회전율과 죽은 재고 비율 비교</td></tr><tr><td>중간</td><td>청과</td><td>재주문 기준 강화, 주간 재고 대 판매 비율 추적</td><td>몇 번의 재주문 주기 동안 묶인 자본 변화 확인</td></tr><tr><td>낮음</td><td>음료</td><td>고가 저회전 상품 점검, 판촉 정리</td><td>정리할 때 마진과 보관 비용 비교</td></tr></table></div><p class='muted'>우선순위는 비율(얼마나 넓게 퍼졌나) 기준이에요. 금액 기준이면 청과가 1위예요.</p>",
   l:["생성된 데이터라 대부분 행에서 유통기한이 입고일보다 빨랐어요. 그래서 유통기한 분석은 뺐고 청과에서 제일 큰 위험인 부패 위험은 반영하지 못했어요.","192개라는 숫자는 75/25 기준에 달려 있어요. 회전율로 정의했으니 죽은 재고가 회전율 낮은 쪽에 몰린 건 발견이 아니라 정의에서 나온 결과예요. 70/30, 80/20 기준으로도 돌려서 순위가 그대로인지 봐야 해요.","단가가 판매가일 가능성이 높아요. 원가가 아니라서 묶인 돈이 실제보다 크게 잡혔을 수 있어요.","기술 통계만 썼어요. 카테고리끼리 비교한 건 정식 검정으로 확인하지 않았어요.","회전율로만 판단했어요. 판매량으로 재고 일수를 계산하고 ABC 분류도 붙여 볼 예정이에요."]},
  en:{note:"This is a Kaggle educational dataset and some fields are generated values. It is not real company data.",
-  q:"<p>Which grocery categories have stock sitting unsold, and how much money is tied up in it? Inventory is where logistics connects most directly to money, so I picked it. I wanted to define the problem myself instead of following a tutorial.</p>",
+  q:"<p>Which grocery categories have stock sitting unsold, and how much money is tied up in it? Inventory is where logistics connects most directly to money, so I picked it.<br>I wanted to define the problem myself instead of following a tutorial.</p>",
   a:"<p>I set the dead stock rule myself. It is not an industry standard.</p><ul><li>Dead_Stock_Score = Stock_Quantity × (1 / (Inventory_Turnover_Rate + 1))</li><li>Items in the top 25% by score and the bottom 25% by turnover are flagged as dead stock</li><li>Tied-up capital = Stock_Quantity × Unit_Price</li></ul><p>In cleaning I fixed a misspelled column name, converted unit price from text to numbers, converted three date columns, and dropped one row with no category. The final data has 989 rows and 16 columns. I cleaned and explored it in Python (Google Colab) and built a four-chart dashboard in Tableau Public.</p>",
   r:"<div class='tw'><table><tr><th>Item</th><th>Result</th></tr><tr><td>Items flagged as dead stock</td><td>192 of 989 (my rule)</td></tr><tr><td>Tied-up capital</td><td>$74,918</td></tr><tr><td>Fruits &amp; Vegetables</td><td>66 dead items, $26,059 tied up (35% of total), largest by value</td></tr><tr><td>Oils &amp; Fats</td><td>27.3% dead stock rate, highest by rate</td></tr><tr><td>Beverages</td><td>$12,237 tied up, few items but high unit prices</td></tr></table></div><span class='sug'>Suggestion (not validated)</span><div class='tw'><table><tr><th>Priority</th><th>Category</th><th>Suggestion</th><th>How to check</th></tr><tr><td>High</td><td>Oils &amp; Fats</td><td>Smaller reorder quantities, review supplier contracts</td><td>Compare turnover and dead stock rate before and after</td></tr><tr><td>Medium</td><td>Fruits &amp; Vegetables</td><td>Tighter reorder points, track weekly stock to sales ratio</td><td>Watch tied-up capital over a few reorder cycles</td></tr><tr><td>Low</td><td>Beverages</td><td>Review high price, slow moving items and clear promotions</td><td>Compare margin and holding cost when clearing</td></tr></table></div><p class='muted'>Priority is based on rate (how widespread it is). By value, Fruits &amp; Vegetables would come first.</p>",
   l:["The data is generated, so in most rows the expiry date came before the received date. I dropped expiry analysis, which means spoilage risk, the biggest risk for produce, is not reflected.","The count of 192 depends on the 75/25 cutoffs. Because the rule uses turnover, dead stock sitting in the low turnover range comes from the definition, not a finding. I need to rerun with 70/30 and 80/20 to see if the category ranking holds.","Unit price is likely the selling price, not cost, so tied-up capital may be overstated.","Descriptive statistics only. Category comparisons were not formally tested.","I judged by turnover only. I plan to add days of inventory from sales and a value-based ABC classification."]}},
-"olist":{hk:"olHook",img:"images/olist.jpg",c:"b",title:"Olist Brazilian E-Commerce Analysis",stack:"Python · pandas · SciPy · Tableau",
+"olist":{hk:"olHook",img:"images/olist.png",c:"b",title:"Olist Brazilian E-Commerce Analysis",stack:"Python · pandas · SciPy · Tableau",
  link:"https://public.tableau.com/app/profile/minseo.choi4768/viz/Olist_E-commerce_Analysis/Olist_Dashboard",
  ko:{note:"처음에는 주문 항목 단위(107,489행)로 검정해서 같은 주문이 여러 번 세어졌어요. 주문 94,184건 단위로 다시 계산했고 결론은 같았어요. 아래 수치는 모두 주문 단위예요. Tableau 대시보드는 아직 항목 단위 값이에요.",
   q:"<p>배송이 늦으면 고객 리뷰 점수도 낮아질까? 차트만 보고 끝내지 않고 통계 검정으로 확인하고 싶었어요. 가설 검정, t 검정, 카이제곱을 배우면서 실제 데이터에 직접 써 보고 싶었거든요.</p>",
@@ -488,7 +488,7 @@ var P={
   a:"<p>I took the Kaggle Netflix Movies and TV Shows dataset (9,827 rows), handled missing values, duplicates and data types in Python (Google Colab), and aggregated with pandas. Ratings use the IMDb score (vote average) only. I built a four-chart Tableau Public dashboard covering genre, year, popularity and language.</p>",
   r:"<div class='tw'><table><tr><th>Item</th><th>Result (approx.)</th></tr><tr><td>Highest rated genres</td><td>Documentary about 7.3, Music about 7.0, History and War about 6.9</td></tr><tr><td>Lowest rated genre</td><td>Horror about 6.0</td></tr><tr><td>Most titles</td><td>Drama about 3,600, Comedy about 2,950, Action about 2,600</td></tr><tr><td>Avg vote by original language</td><td>ko about 7.2, ja about 7.1, hi about 6.95, es about 6.9, zh about 6.8, fr about 6.6, en about 6.5 (title counts per language being checked)</td></tr><tr><td>Popularity and rating</td><td>Genres cluster between 6 and 7.5, and ratings don't clearly rise with popularity (about 25 to 55). No correlation computed yet</td></tr><tr><td>Titles per year</td><td>About 1,350 in 2017 to 2018, about 1,050 in 2020, peak of about 1,550 in 2021</td></tr></table></div><p>The 2020 dip lines up in time with COVID, but the data does not prove that.</p><span class='sug'>Suggestion (not validated)</span><ul><li>Invest in niche genres like documentary and music that rate high despite fewer titles</li><li>Expand Korean content, which has the highest average vote (title count needs checking)</li><li>Separate popularity strategy from editorial strategy, since popular genres are not the highest rated</li></ul>",
   l:["Descriptive statistics only, no tests.","It is a catalog snapshot, so it differs from actual production volume.","Only the IMDb score is used, and the popularity metric depends on the data provider's definition.","I haven't checked the number of Korean titles (n). Small counts make averages swing, so the Korean result is still being checked.","No correlation was computed, so I don't draw conclusions from the scatter plot alone.","The last year in the yearly chart is not interpreted because the data period hasn't been verified."]}},
-"ohtani":{hk:"ohHook",img:"images/ohtani.jpg",c:"b",title:"Ohtani Career Batting Analysis",stack:"pybaseball · SQLite · SQL · Python · Tableau",
+"ohtani":{hk:"ohHook",img:"images/ohtani.png",c:"b",title:"Ohtani Career Batting Analysis",stack:"pybaseball · SQLite · SQL · Python · Tableau",
  link:"https://public.tableau.com/app/profile/minseo.choi4768/viz/Ohtani_Career_Batting_Analysis/Ohtani_San_Dashboard",
  ko:{note:"수치는 정리 원본 기준이에요. 최신 시즌 홈런 수랑 타구 속도 값의 출처는 공식 기록으로 확인하는 중이에요.",
   q:"<p>오타니 쇼헤이의 커리어 타격 성적은 시즌마다 어떻게 변했을까? 다저스로 옮긴 뒤에 달라진 게 있을까?</p>",
@@ -500,7 +500,7 @@ var P={
   a:"<p>I pulled MLB Baseball Savant data with pybaseball for the 2018 to 2025 seasons, keeping regular season games only (game_type = 'R') to match official MLB records. The pipeline runs pybaseball (collection), SQLite (storage), SQL (queries), Python (visuals), then Tableau (dashboard).</p><div class='tw'><table><tr><th>SQL feature</th><th>Used for</th></tr><tr><td>GROUP BY</td><td>Totals by season and pitch type</td></tr><tr><td>CASE WHEN</td><td>Home runs by pitch type</td></tr><tr><td>SUBSTR</td><td>Pulling the year from game_date</td></tr><tr><td>Subquery</td><td>Filtering seasons above career average</td></tr><tr><td>RANK() OVER</td><td>Ranking seasons by home runs</td></tr><tr><td>LAG() OVER</td><td>Year over year home run change</td></tr></table></div>",
   r:"<div class='tw'><table><tr><th>Item</th><th>Result</th></tr><tr><td>Average exit velocity</td><td>92.6 mph in 2018, 95.7 mph in 2024 (season average, source being checked)</td></tr><tr><td>Home runs</td><td>22 in 2018, latest season being checked</td></tr><tr><td>Biggest year over year jump</td><td>+39 in 2021 (2020 was a shortened season, which inflates the jump)</td></tr><tr><td>After the Dodgers move</td><td>Numbers come out higher after the move</td></tr></table></div>",
   l:["Only two or three seasons since the move, so the sample is small. I can't say the move caused the improvement.","Exit velocity is a season average, and I didn't check measurement conditions or sample differences.","The latest season's home run total (54 or 55) is being checked against official records."]}},
-"wavelength":{hk:"wvHook",img:"images/wavelength.jpg",c:"y",title:"Wavelength Music App User Behavior Analysis",stack:"Python · numpy · pandas · Matplotlib · Tableau",
+"wavelength":{hk:"wvHook",img:"images/wavelength.png",c:"y",title:"Wavelength Music App User Behavior Analysis",stack:"Python · numpy · pandas · Matplotlib · Tableau",
  link:"https://public.tableau.com/app/profile/minseo.choi4768/viz/Wavelength_User_Behavior_Analysis/WavelengthUserBehaviorDashboard",
  ko:{note:"시뮬레이션 데이터로 한 프로젝트예요. 실제 사용자 데이터가 아니고 가상 사용자 800명의 60일치 행동 로그를 generate_events.py로 직접 만들었어요. 아래 수치는 실제 서비스에서 찾은 결과가 아니에요.",
   q:"<p>리텐션, 퍼널 전환, 구독 요인은 어떻게 분석할까? 분석 과정(EDA, 퍼널, 세분화)을 보여주려고 한 연습 프로젝트예요.</p>",
